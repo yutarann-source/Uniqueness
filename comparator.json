@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "MaximalRelevantVariables.Uniqueness.uniqueness"
+  ],
+  "definition_names": [
+    "MaximalRelevantVariables.Uniqueness.tree",
+    "MaximalRelevantVariables.Uniqueness.Canonical",
+    "MaximalRelevantVariables.Uniqueness.UniqueAt",
+    "MaximalRelevantVariables.Uniqueness.UniquenessTheorem"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

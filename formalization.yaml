@@ -1,0 +1,19 @@
+project:
+  name: "Uniqueness"
+  description: "Classification of Boolean functions attaining the sharp bound on the number of relevant variables."
+  authors: []
+  license: "Apache-2.0"
+  responsible_maintainers: []
+
+classification:
+  arxiv: ["math.CO"]
+
+sources:
+  - title: "Uniqueness of Boolean Functions with the Maximal Number of Relevant Variables of Prescribed Real Degree"
+    authors: ["Yuriy Tarannikov"]
+    id: "paper/uniqueness.pdf"
+    relationship: "formalizes"
+
+review:
+  status: "self-assessed"
+  notes: "The proof extends the MaximalRelevantVariables formalization. See STATUS.md for scope."

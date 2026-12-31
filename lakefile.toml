@@ -1,0 +1,210 @@
+name = "lean_verification_template"
+version = "0.1.0"
+defaultTargets = ["Challenge", "Solution", "Supplementary"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "MaximalRelevantVariables"
+
+[[lean_lib]]
+name = "Consequences"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "Hitting"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "Root"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "FullParity"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "AuditSteps"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "Supplementary"
+srcDir = "MaximalRelevantVariables/Extras"
+
+
+[[lean_lib]]
+name = "Enumeration"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "CountingPolynomial"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "DirectFour"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "SmallCounts"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "Endpoints"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "RootSets"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "RootFibers"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "Labeled"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "Immunity"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "Resilience"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "Leading"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "ResilientAsymptotics"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "BalancedChildren"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "Stabilizer"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "Predominance"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "SignedANF"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "StructuralInterfaces"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "BoxCover"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "PartitionClassification"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "ClausePartition"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "PhysicalPairs"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "ExactLift"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "Reduction"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "Occurrence"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "SmallGrid"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "LargeEstimates"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "Representatives"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "SignedPartition"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "SignedCell"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "SignedLocalization"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "GlobalNode"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "PathFactors"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "FixedPath"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "ConditionalIncidence"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "CommonProduct"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "AffineBinders"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "SpectralColumns"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "TrackedPartition"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "Synchronized"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "QuotientCopies"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "PaperMaximum"
+srcDir = "MaximalRelevantVariables/Extras"
+
+[[lean_lib]]
+name = "AdditionalResults"
+srcDir = "MaximalRelevantVariables/Extras"
